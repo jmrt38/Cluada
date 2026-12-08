@@ -53,3 +53,12 @@
  904.60000000000000000000
 (1 row)
 
+  boisson   | nb_tirés 
+------------+----------
+ espresso   |      431
+ chocolat   |      418
+ allonge    |      411
+ cappuccino |      400
+ the        |      396
+(5 rows)
+
