@@ -1,0 +1,55 @@
+    nom    |  prenom  |     nom_service     
+-----------+----------+---------------------
+ Bouaziz   | Yanis    | Commercial
+ Da Silva  | Ines     | Commercial
+ Leroy     | Antoine  | Commercial
+ Meyer     | Clara    | Commercial
+ Renard    | Océane   | Commercial
+ Blanchard | Nicolas  | Comptabilité
+ Ferrari   | Giulia   | Comptabilité
+ Schmitt   | Hugo     | Comptabilité
+ Ben Salem | Mehdi    | Conseil
+ Diallo    | Aïssatou | Conseil
+ Garnier   | Thomas   | Conseil
+ Haddad    | Sarah    | Conseil
+ Kowalski  | Eva      | Conseil
+ Lefevre   | Julie    | Conseil
+ Marchetti | Paolo    | Conseil
+ Morel     | Lucas    | Conseil
+ Nguyen    | Linh     | Conseil
+ Petit     | Marc     | Conseil
+ Rousseau  | Camille  | Conseil
+ Traoré    | Fatou    | Conseil
+ Benali    | Nadia    | Data
+ Costa     | Rafael   | Data
+ Dubois    | Elise    | Data
+ Fontaine  | Chloé    | Data
+ Lambert   | Manon    | Data
+ Okonkwo   | David    | Data
+ Delcourt  | Anne     | Direction
+ Mansouri  | Karim    | Direction
+ Roy       | Amandine | IT
+ Toure     | Ibrahim  | IT
+ Vidal     | Margaux  | IT
+ Weber     | Julien   | IT
+ Girard    | Laura    | Ressources Humaines
+ Ndiaye    | Ousmane  | Ressources Humaines
+ Perrin    | Sophie   | Ressources Humaines
+(35 rows)
+
+         nom         | nb_employe 
+---------------------+------------
+ Comptabilité        |          3
+ Data                |          6
+ Conseil             |         12
+ Commercial          |          5
+ Direction           |          2
+ IT                  |          4
+ Ressources Humaines |          3
+(7 rows)
+
+   Chiffre_affaire_en_€   
+--------------------------
+ 904.60000000000000000000
+(1 row)
+
