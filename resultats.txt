@@ -62,3 +62,42 @@
  the        |      396
 (5 rows)
 
+    nom    |  prenom  | total(€) 
+-----------+----------+----------
+ Petit     | Marc     |   143.10
+ Weber     | Julien   |    28.10
+ Diallo    | Aïssatou |    27.20
+ Delcourt  | Anne     |    27.00
+ Dubois    | Elise    |    26.90
+ Da Silva  | Ines     |    24.80
+ Blanchard | Nicolas  |    24.40
+ Leroy     | Antoine  |    24.10
+ Perrin    | Sophie   |    23.90
+ Mansouri  | Karim    |    23.80
+ Vidal     | Margaux  |    23.70
+ Kowalski  | Eva      |    23.60
+ Bouaziz   | Yanis    |    23.50
+ Garnier   | Thomas   |    23.30
+ Lambert   | Manon    |    23.00
+ Haddad    | Sarah    |    22.80
+ Rousseau  | Camille  |    22.80
+ Lefevre   | Julie    |    22.50
+ Okonkwo   | David    |    22.40
+ Traoré    | Fatou    |    22.40
+ Renard    | Océane   |    22.30
+ Toure     | Ibrahim  |    22.30
+ Girard    | Laura    |    22.30
+ Nguyen    | Linh     |    21.90
+ Fontaine  | Chloé    |    21.60
+ Ferrari   | Giulia   |    20.90
+ Morel     | Lucas    |    20.70
+ Costa     | Rafael   |    20.60
+ Marchetti | Paolo    |    20.00
+ Roy       | Amandine |    19.50
+ Schmitt   | Hugo     |    19.50
+ Ndiaye    | Ousmane  |    19.00
+ Benali    | Nadia    |    18.80
+ Ben Salem | Mehdi    |    17.60
+ Meyer     | Clara    |    14.30
+(35 rows)
+
